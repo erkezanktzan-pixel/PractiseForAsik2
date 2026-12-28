@@ -7,7 +7,7 @@ public class Main {
     public static void main(String[] args){
         Employee e1 = new Employee("John","Lennon","Teacher",27045.78);
         Employee e2 = new Employee("George","Harrison","Programmer",50000);
-        Student s1 = new Student("Ringo","Star",2.0);
+        Student s1 = new Student("Ringo","Starr",2.0);
         Student s2 = new Student("Paul","McCartney",3.5);
 
         ArrayList<Person> people = new ArrayList<>();
