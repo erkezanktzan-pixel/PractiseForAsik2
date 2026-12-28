@@ -23,7 +23,7 @@ public class Main {
     public static void printData(Iterable<Person> people){
         for(Person p : people){
             String money = String.format(Locale.US,"%.2f",p.getPaymentAmount());
-            System.out.println(p + " earns " + money + "tenge");
+            System.out.println(p + " earns " + money + " tenge");
         }
     }
 }
